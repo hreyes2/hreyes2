@@ -12,7 +12,7 @@ Exploring new tools and frameworks
 
 🌱 Currently learning
 
-JavaScript / Python / React / Backend stuff (pick what fits)
+JavaScript / Python / React / Backend stuff 
 
 Better coding practices and clean architecture
 
