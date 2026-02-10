@@ -1,16 +1,47 @@
-## Hi there 👋
+Hi there 👋 I’m Hector
 
-<!--
-**hreyes2/hreyes2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a developer who enjoys building things, learning new tech, and solving real-world problems with code.
 
-Here are some ideas to get you started:
+🔭 Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Personal projects to sharpen my skills
+
+Improving my GitHub portfolio
+
+Exploring new tools and frameworks
+
+🌱 Currently learning
+
+JavaScript / Python / React / Backend stuff (pick what fits)
+
+Better coding practices and clean architecture
+
+👯 Looking to collaborate on
+
+Open-source projects
+
+Beginner-friendly repos
+
+Anything where I can learn and contribute
+
+💬 Ask me about
+
+What I’m learning right now
+
+How I approach projects
+
+My journey into tech
+
+📫 How to reach me
+
+GitHub: @hreyes2
+
+LinkedIn: https://www.linkedin.com/in/hector-b-reyes/
+
+😄 Pronouns
+
+he/him
+
+⚡ Fun fact
+
+I’m always down to learn something new — even if it’s hard at first 🚀
